@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Internship Board</h1>
+        <p>Find your dream internship and start your career!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="search-section" aria-label="Search internships">
+            <label for="search">Search internships</label>
+            <input type="search" id="search"
+                placeholder="Search by title or company...">
+
+            <label for="domain">Select Domain</label>
+            <select id="domain">
+                <option value="all">All Domains</option>
+                <option value="Full Stack Development">Full Stack Development</option>
+                <option value="Data Analytics">Data Analytics</option>
+                <option value="UI/UX">UI/UX</option>
+                <option value="Cyber Security">Cyber Security</option>
+            </select>
+
+            <label for="workMode">Work Mode</label>
+            <select id="workMode">
+                <option value="all">All Work Modes</option>
+                <option value="Remote">Remote</option>
+                <option value="Hybrid">Hybrid</option>
+                <option value="On-site">On-site</option>
+            </select>
+        </section>
+
+        <h2>Available Internships</h2>
+
+        <p id="status" role="status" aria-live="polite"></p>
+
+        <section id="internshipList" class="internship-list"
+            aria-label="Internship listings">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Internship Board | Find Your Opportunity</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
